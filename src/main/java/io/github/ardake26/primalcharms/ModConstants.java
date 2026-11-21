@@ -29,4 +29,20 @@ public class ModConstants {
         public static final double RARE_BEAR_CHARM_SPEED_COST = -0.08;
         public static final double LEGENDARY_BEAR_CHARM_SPEED_COST = 0;
     }
+
+    public static final class TURTLE_CHARM_CONSTANTS {
+        public static final String COMMON_ITEM_ID = "common_turtle_charm";
+        public static final String RARE_ITEM_ID = "rare_turtle_charm";
+        public static final String LEGENDARY_ITEM_ID = "legendary_turtle_charm";
+        public static final int STACK_SIZE = 1;
+        public static final double COMMON_TURTLE_CHARM_ARMOR = 2;
+        public static final double RARE_TURTLE_CHARM_ARMOR = 4;
+        public static final double LEGENDARY_TURTLE_CHARM_ARMOR = 6;
+        public static final double COMMON_TURTLE_CHARM_ARMOR_TOUGHNESS = 0;
+        public static final double RARE_TURTLE_CHARM_ARMOR_TOUGHNESS = 1;
+        public static final double LEGENDARY_TURTLE_CHARM_ARMOR_TOUGHNESS = 2;
+        public static final double COMMON_TURTLE_CHARM_ATTACK_SPEED_COST = -0.15;
+        public static final double RARE_TURTLE_CHARM_ATTACK_SPEED_COST = -0.08;
+        public static final double LEGENDARY_TURTLE_CHARM_ATTACK_SPEED_COST = 0;
+    }
 }

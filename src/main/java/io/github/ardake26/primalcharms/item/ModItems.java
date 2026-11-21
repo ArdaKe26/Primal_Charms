@@ -5,6 +5,7 @@ import java.util.function.Function;
 import io.github.ardake26.primalcharms.PrimalCharms;
 import io.github.ardake26.primalcharms.ModConstants.BEAR_CHARM_CONSTANTS;
 import io.github.ardake26.primalcharms.ModConstants.CHEETAH_CHARM_CONSTANTS;
+import io.github.ardake26.primalcharms.ModConstants.TURTLE_CHARM_CONSTANTS;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -41,6 +42,22 @@ public class ModItems {
                         props -> new BearCharmItem(props, BEAR_CHARM_CONSTANTS.LEGENDARY_BEAR_CHARM_MAX_HEALTH,
                                         BEAR_CHARM_CONSTANTS.LEGENDARY_BEAR_CHARM_KNOCKBACK_RESISTANCE,
                                         BEAR_CHARM_CONSTANTS.LEGENDARY_BEAR_CHARM_SPEED_COST));
+
+        public static final Item COMMON_TURTLE_CHARM = registerItem(TURTLE_CHARM_CONSTANTS.COMMON_ITEM_ID,
+                        new Item.Properties().stacksTo(TURTLE_CHARM_CONSTANTS.STACK_SIZE).rarity(Rarity.UNCOMMON),
+                        props -> new TurtleCharmItem(props, TURTLE_CHARM_CONSTANTS.COMMON_TURTLE_CHARM_ARMOR,
+                                        TURTLE_CHARM_CONSTANTS.COMMON_TURTLE_CHARM_ARMOR_TOUGHNESS,
+                                        TURTLE_CHARM_CONSTANTS.COMMON_TURTLE_CHARM_ATTACK_SPEED_COST));
+        public static final Item RARE_TURTLE_CHARM = registerItem(TURTLE_CHARM_CONSTANTS.RARE_ITEM_ID,
+                        new Item.Properties().stacksTo(TURTLE_CHARM_CONSTANTS.STACK_SIZE).rarity(Rarity.RARE),
+                        props -> new TurtleCharmItem(props, TURTLE_CHARM_CONSTANTS.RARE_TURTLE_CHARM_ARMOR,
+                                        TURTLE_CHARM_CONSTANTS.RARE_TURTLE_CHARM_ARMOR_TOUGHNESS,
+                                        TURTLE_CHARM_CONSTANTS.RARE_TURTLE_CHARM_ATTACK_SPEED_COST));
+        public static final Item LEGENDARY_TURTLE_CHARM = registerItem(TURTLE_CHARM_CONSTANTS.LEGENDARY_ITEM_ID,
+                        new Item.Properties().stacksTo(TURTLE_CHARM_CONSTANTS.STACK_SIZE).rarity(Rarity.EPIC),
+                        props -> new TurtleCharmItem(props, TURTLE_CHARM_CONSTANTS.LEGENDARY_TURTLE_CHARM_ARMOR,
+                                        TURTLE_CHARM_CONSTANTS.LEGENDARY_TURTLE_CHARM_ARMOR_TOUGHNESS,
+                                        TURTLE_CHARM_CONSTANTS.LEGENDARY_TURTLE_CHARM_ATTACK_SPEED_COST));
 
         private static Item registerItem(String itemName, Item.Properties properties,
                         Function<Item.Properties, Item> factory) {

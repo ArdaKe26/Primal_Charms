@@ -4,5 +4,9 @@
   "item.primal-charms.legendary_cheetah_charm": "Legendary Cheetah Charm",
   "item.primal-charms.common_bear_charm": "Bear Charm",
   "item.primal-charms.rare_bear_charm": "Rare Bear Charm",
-  "item.primal-charms.legendary_bear_charm": "Legendary Bear Charm"
+  "item.primal-charms.legendary_bear_charm": "Legendary Bear Charm",
+  "item.primal-charms.common_turtle_charm": "Turtle Charm",
+  "item.primal-charms.rare_turtle_charm": "Rare Turtle Charm",
+  "item.primal-charms.legendary_turtle_charm": "Legendary Turtle Charm",
+  "itemGroup.primal-charms.charms": "Primal Charms"
 }

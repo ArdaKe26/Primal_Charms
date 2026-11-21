@@ -5,6 +5,9 @@
     "primal-charms:legendary_cheetah_charm",
     "primal-charms:common_bear_charm",
     "primal-charms:rare_bear_charm",
-    "primal-charms:legendary_bear_charm"
+    "primal-charms:legendary_bear_charm",
+    "primal-charms:common_turtle_charm",
+    "primal-charms:rare_turtle_charm",
+    "primal-charms:legendary_turtle_charm"
   ]
 }
