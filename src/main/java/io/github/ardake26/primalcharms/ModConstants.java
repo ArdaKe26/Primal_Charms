@@ -45,4 +45,33 @@ public class ModConstants {
         public static final double RARE_TURTLE_CHARM_ATTACK_SPEED_COST = -0.08;
         public static final double LEGENDARY_TURTLE_CHARM_ATTACK_SPEED_COST = 0;
     }
+
+    public static final class LOOT_TABLE_RATES {
+        public static final float COMMON_CHEETAH_SAVANNA_VILLAGE = 0.1f;
+        public static final float COMMON_CHEETAH_DESERT_VILLAGE = 0.1f;
+        public static final float RARE_CHEETAH_DESERT_VILLAGE = 0.04f;
+        public static final float RARE_CHEETAH_SAVANNA_VILLAGE = 0.04f;
+        public static final float RARE_CHEETAH_DESERT_PYRAMID = 0.08f;
+        public static final float RARE_CHEETAH_JUNGLE_TEMPLE = 0.08f;
+        public static final float LEGENDARY_CHEETAH_DESERT_PYRAMID = 0.02f;
+        public static final float LEGENDARY_CHEETAH_JUNGLE_TEMPLE = 0.02f;
+
+        public static final float COMMON_BEAR_TAIGA_VILLAGE = 0.1f;
+        public static final float COMMON_BEAR_SNOWY_VILLAGE = 0.1f;
+        public static final float RARE_BEAR_TAIGA_VILLAGE = 0.04f;
+        public static final float RARE_BEAR_SNOWY_VILLAGE = 0.04f;
+        public static final float RARE_BEAR_IGLOO = 0.08f;
+        public static final float RARE_BEAR_WOODLAND_MANSION = 0.08f;
+        public static final float LEGENDARY_BEAR_IGLOO = 0.02f;
+        public static final float LEGENDARY_BEAR_WOODLAND_MANSION = 0.02f;
+
+        public static final float COMMON_TURTLE_SHIPWRECK_SUPPLY = 0.1f;
+        public static final float COMMON_TURTLE_UNDERWATER_RUIN_SMALL = 0.1f;
+        public static final float RARE_TURTLE_SHIPWRECK_SUPPLY = 0.04f;
+        public static final float RARE_TURTLE_UNDERWATER_RUIN_SMALL = 0.04f;
+        public static final float RARE_TURTLE_UNDERWATER_RUIN_BIG = 0.08f;
+        public static final float RARE_TURTLE_SHIPWRECK_TREASURE = 0.08f;
+        public static final float LEGENDARY_TURTLE_SHIPWRECK_TREASURE = 0.02f;
+        public static final float LEGENDARY_TURTLE_BURIED_TREASURE = 0.05f;
+    }
 }

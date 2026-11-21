@@ -9,6 +9,7 @@ import org.slf4j.LoggerFactory;
 
 import io.github.ardake26.primalcharms.item.ModItemGroups;
 import io.github.ardake26.primalcharms.item.ModItems;
+import io.github.ardake26.primalcharms.loot.ModLootTable;
 
 public class PrimalCharms implements ModInitializer {
 	public static final String MOD_ID = "primal-charms";
@@ -27,6 +28,7 @@ public class PrimalCharms implements ModInitializer {
 		LOGGER.info("Primal Charms is launching");
 		ModItems.initialize();
 		ModItemGroups.initialize();
+		ModLootTable.initialize();
 	}
 
 	public static Identifier id(String path) {
