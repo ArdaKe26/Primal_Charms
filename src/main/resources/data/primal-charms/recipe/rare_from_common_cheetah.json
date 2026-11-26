@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "primal-charms:common_cheetah_charm",
+    "primal-charms:common_cheetah_charm",
+    "primal-charms:common_cheetah_charm"
+  ],
+  "result": {
+    "id": "primal-charms:rare_cheetah_charm",
+    "count": 1
+  }
+}

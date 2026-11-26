@@ -24,6 +24,9 @@ public class ModItemGroups {
                         output.accept(ModItems.COMMON_TURTLE_CHARM);
                         output.accept(ModItems.RARE_TURTLE_CHARM);
                         output.accept(ModItems.LEGENDARY_TURTLE_CHARM);
+                        output.accept(ModItems.COMMON_MOLE_CHARM);
+                        output.accept(ModItems.RARE_MOLE_CHARM);
+                        output.accept(ModItems.LEGENDARY_MOLE_CHARM);
                     })
                     .build());
 

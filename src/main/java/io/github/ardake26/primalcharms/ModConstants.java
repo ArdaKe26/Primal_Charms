@@ -46,6 +46,19 @@ public class ModConstants {
         public static final double LEGENDARY_TURTLE_CHARM_ATTACK_SPEED_COST = 0;
     }
 
+    public static final class MOLE_CHARM_CONSTANTS {
+        public static final String COMMON_ITEM_ID = "common_mole_charm";
+        public static final String RARE_ITEM_ID = "rare_mole_charm";
+        public static final String LEGENDARY_ITEM_ID = "legendary_mole_charm";
+        public static final int STACK_SIZE = 1;
+        public static final double COMMON_MOLE_CHARM_MINING_SPEED = 0.2;
+        public static final double RARE_MOLE_CHARM_MINING_SPEED = 0.4;
+        public static final double LEGENDARY_MOLE_CHARM_MINING_SPEED = 0.6;
+        public static final double COMMON_MOLE_CHARM_ATTACK_DAMAGE_COST = -0.15;
+        public static final double RARE_MOLE_CHARM_ATTACK_DAMAGE_COST = -0.08;
+        public static final double LEGENDARY_MOLE_CHARM_ATTACK_DAMAGE_COST = 0;
+    }
+
     public static final class LOOT_TABLE_RATES {
         public static final float COMMON_CHEETAH_SAVANNA_VILLAGE = 0.1f;
         public static final float COMMON_CHEETAH_DESERT_VILLAGE = 0.1f;
@@ -73,5 +86,14 @@ public class ModConstants {
         public static final float RARE_TURTLE_SHIPWRECK_TREASURE = 0.08f;
         public static final float LEGENDARY_TURTLE_SHIPWRECK_TREASURE = 0.02f;
         public static final float LEGENDARY_TURTLE_BURIED_TREASURE = 0.05f;
+
+        public static final float COMMON_MOLE_ABANDONED_MINESHAFT = 0.1f;
+        public static final float COMMON_MOLE_SIMPLE_DUNGEON = 0.1f;
+        public static final float RARE_MOLE_ABANDONED_MINESHAFT = 0.04f;
+        public static final float RARE_MOLE_SIMPLE_DUNGEON = 0.04f;
+        public static final float RARE_MOLE_STRONGHOLD_CORRIDOR = 0.08f;
+        public static final float RARE_MOLE_STRONGHOLD_CROSSING = 0.08f;
+        public static final float LEGENDARY_MOLE_STRONGHOLD_CORRIDOR = 0.02f;
+        public static final float LEGENDARY_MOLE_STRONGHOLD_CROSSING = 0.02f;
     }
 }

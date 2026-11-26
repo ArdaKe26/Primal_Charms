@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "primal-charms:common_turtle_charm",
+    "primal-charms:common_turtle_charm",
+    "primal-charms:common_turtle_charm"
+  ],
+  "result": {
+    "id": "primal-charms:rare_turtle_charm",
+    "count": 1
+  }
+}

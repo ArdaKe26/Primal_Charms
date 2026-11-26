@@ -5,6 +5,7 @@ import java.util.function.Function;
 import io.github.ardake26.primalcharms.PrimalCharms;
 import io.github.ardake26.primalcharms.ModConstants.BEAR_CHARM_CONSTANTS;
 import io.github.ardake26.primalcharms.ModConstants.CHEETAH_CHARM_CONSTANTS;
+import io.github.ardake26.primalcharms.ModConstants.MOLE_CHARM_CONSTANTS;
 import io.github.ardake26.primalcharms.ModConstants.TURTLE_CHARM_CONSTANTS;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -58,6 +59,19 @@ public class ModItems {
                         props -> new TurtleCharmItem(props, TURTLE_CHARM_CONSTANTS.LEGENDARY_TURTLE_CHARM_ARMOR,
                                         TURTLE_CHARM_CONSTANTS.LEGENDARY_TURTLE_CHARM_ARMOR_TOUGHNESS,
                                         TURTLE_CHARM_CONSTANTS.LEGENDARY_TURTLE_CHARM_ATTACK_SPEED_COST));
+
+        public static final Item COMMON_MOLE_CHARM = registerItem(MOLE_CHARM_CONSTANTS.COMMON_ITEM_ID,
+                        new Item.Properties().stacksTo(MOLE_CHARM_CONSTANTS.STACK_SIZE).rarity(Rarity.UNCOMMON),
+                        props -> new MoleCharmItem(props, MOLE_CHARM_CONSTANTS.COMMON_MOLE_CHARM_MINING_SPEED,
+                                        MOLE_CHARM_CONSTANTS.COMMON_MOLE_CHARM_ATTACK_DAMAGE_COST));
+        public static final Item RARE_MOLE_CHARM = registerItem(MOLE_CHARM_CONSTANTS.RARE_ITEM_ID,
+                        new Item.Properties().stacksTo(MOLE_CHARM_CONSTANTS.STACK_SIZE).rarity(Rarity.RARE),
+                        props -> new MoleCharmItem(props, MOLE_CHARM_CONSTANTS.RARE_MOLE_CHARM_MINING_SPEED,
+                                        MOLE_CHARM_CONSTANTS.RARE_MOLE_CHARM_ATTACK_DAMAGE_COST));
+        public static final Item LEGENDARY_MOLE_CHARM = registerItem(MOLE_CHARM_CONSTANTS.LEGENDARY_ITEM_ID,
+                        new Item.Properties().stacksTo(MOLE_CHARM_CONSTANTS.STACK_SIZE).rarity(Rarity.EPIC),
+                        props -> new MoleCharmItem(props, MOLE_CHARM_CONSTANTS.LEGENDARY_MOLE_CHARM_MINING_SPEED,
+                                        MOLE_CHARM_CONSTANTS.LEGENDARY_MOLE_CHARM_ATTACK_DAMAGE_COST));
 
         private static Item registerItem(String itemName, Item.Properties properties,
                         Function<Item.Properties, Item> factory) {

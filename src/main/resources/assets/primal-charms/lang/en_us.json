@@ -8,5 +8,8 @@
   "item.primal-charms.common_turtle_charm": "Turtle Charm",
   "item.primal-charms.rare_turtle_charm": "Rare Turtle Charm",
   "item.primal-charms.legendary_turtle_charm": "Legendary Turtle Charm",
+  "item.primal-charms.common_mole_charm": "Mole Charm",
+  "item.primal-charms.rare_mole_charm": "Rare Mole Charm",
+  "item.primal-charms.legendary_mole_charm": "Legendary Mole Charm",
   "itemGroup.primal-charms.charms": "Primal Charms"
 }

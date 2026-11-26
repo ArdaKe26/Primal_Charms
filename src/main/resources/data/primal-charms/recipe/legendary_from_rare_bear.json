@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "primal-charms:rare_bear_charm",
+    "primal-charms:rare_bear_charm",
+    "primal-charms:rare_bear_charm"
+  ],
+  "result": {
+    "id": "primal-charms:legendary_bear_charm",
+    "count": 1
+  }
+}
