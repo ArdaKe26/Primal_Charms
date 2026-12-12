@@ -11,5 +11,6 @@
   "item.primal-charms.common_mole_charm": "Mole Charm",
   "item.primal-charms.rare_mole_charm": "Rare Mole Charm",
   "item.primal-charms.legendary_mole_charm": "Legendary Mole Charm",
-  "itemGroup.primal-charms.charms": "Primal Charms"
+  "itemGroup.primal-charms.charms": "Primal Charms",
+  "tooltip.primal-charms.cheetah_hunger": "Hunger Drains Faster"
 }

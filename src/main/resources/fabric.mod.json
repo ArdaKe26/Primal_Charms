@@ -6,10 +6,11 @@
   "description": "This mod is primal charms mod which you can equip the charms as necklaces and gain animal powers",
   "authors": ["ardake26"],
   "contact": {
-    "homepage": "https://fabricmc.net/",
-    "sources": "https://github.com/FabricMC/fabric-example-mod"
+    "homepage": "https://github.com/ArdaKe26/Primal_Charms",
+    "sources": "https://github.com/ArdaKe26/Primal_Charms",
+    "issues": "https://github.com/ArdaKe26/Primal_Charms/issues"
   },
-  "license": "CC0-1.0",
+  "license": "MIT",
   "icon": "assets/primal-charms/icon.png",
   "environment": "*",
   "entrypoints": {
